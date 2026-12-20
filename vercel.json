@@ -1,4 +1,18 @@
 {
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "mcdesign.bio" }],
+      "destination": "https://mcdesign.theroyeffect.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.mcdesign.bio" }],
+      "destination": "https://mcdesign.theroyeffect.com/:path*",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/__l5e/:path*",
